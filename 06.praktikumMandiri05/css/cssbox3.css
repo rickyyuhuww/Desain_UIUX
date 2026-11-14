@@ -1,0 +1,56 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box1 {
+    width: auto;
+    height: 7vh;
+    background-color: blue;
+    margin: 10px;
+    border: 1px solid;
+}
+
+.box2 {
+    width: 300px;
+    height: 7vh;
+    background-color: yellow;
+    margin: 10px;
+    border: 1px solid;
+}
+
+.box3 {
+    width: 300px;
+    height: 50vh;
+    background-color: greenyellow;
+    margin: 10px;
+    border: 1px solid;
+}
+
+.box4 {
+    flex: 1;
+    width: auto;
+    height: 7vh;
+    background-color: red;
+    margin: 10px;
+    border: 1px solid;
+}
+
+.box5 {
+    flex: 1;
+    width: auto;
+    height: 50vh;
+    background-color: cyan;
+    margin: 10px;
+    border: 1px solid;
+}
+
+.box6 {
+    flex: 1;
+    width: auto;
+    height: 50vh;
+    background-color: grey;
+    margin: 10px;
+    border: 1px solid;
+}

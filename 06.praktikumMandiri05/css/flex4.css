@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #fca3a3;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+    gap: 20px;
+}
+
+header, footer {
+    background-color: #8cc9c2;
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.konten {
+    display: flex;
+    flex: 1;
+    gap: 20px;
+}
+
+aside {
+    background-color: #5ca6a6;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+article {
+    background-color: #f47474;
+    flex: 2.5;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.judul-article {
+    text-align: center;
+    font-size: 20px;
+}
+
+.galeri {
+    display: flex;
+    gap: 20px;
+}
+
+.img-box {
+    background-color: #cccccc;
+    flex: 1;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}

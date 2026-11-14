@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+}
+
+header, footer {
+    background-color: yellow;
+    height: 15vh;
+    padding: 20px 30px;
+}
+
+.main {
+    display: flex;
+    height: 70vh;
+}
+
+article {
+    background-color: whitesmoke;
+    flex: 3;
+    padding: 20px 30px;
+}
+
+aside {
+    background-color: pink;
+    flex: 1;
+    padding: 20px 30px;
+}
+
+nav {
+    background-color: cyan;
+    flex: 1;
+    padding: 20px 30px;
+}

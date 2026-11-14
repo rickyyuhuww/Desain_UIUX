@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+}
+
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+nav {
+    background-color: pink;
+    width: 20%;
+    padding: 25px;
+}
+
+.kanan {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+header, footer {
+    background-color: yellow;
+    height: 15vh;
+    padding: 25px;
+}
+
+.tengah {
+    display: flex;
+    flex: 1;
+}
+
+article {
+    background-color: whitesmoke;
+    flex: 3;
+    padding: 25px;
+}
+
+aside {
+    background-color: cyan;
+    flex: 1;
+    padding: 25px;
+}

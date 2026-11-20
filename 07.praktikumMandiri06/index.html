@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum JavaScript</title>
+</head>
+
+<body>
+    <h2>Praktikum Basic JavaScript</h2>
+    <p>Lihat hasil melalui console (12)</p>
+</body>
+<script>
+    //TULIS KODE DISINI
+    const namaMahasiswa = "Budi Santoso";
+    const tugas = 80;
+    const uts = 70;
+    const uas = 90;
+
+    const nilaiAkhir = tugas * 0.30 + uts * 0.30 + uas * 0.40;
+    let statusKelulusan;
+
+    if (nilaiAkhir >= 60) {
+        statusKelulusan = "LULUS";
+    } else {
+        statusKelulusan = "TIDAK LULUS";
+    }
+
+    console.log("Nama Mahasiswa:", namaMahasiswa);
+    console.log("Nilai Akhir:", nilaiAkhir);
+    console.log("Status Kelulusan:", statusKelulusan);
+</script>
+
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percobaan 4</title>
+</head>
+<body>
+    <h2>form sapaan</h2>
+    <input id="nama" type="text" placeholder="Masukkan nama Anda">
+    <p id="pesan">Silakan masukkan nama Anda</p>
+
+    <script>
+        const inputNama =document.querySelector("#nama");
+        const pesan = document.querySelector("#pesan");
+
+        function tampilkanSapaan() {
+            const nama = inputNama.value.trim();
+            pesan.textContent = nama === "" ?
+            "Silakan masukkan nama Anda" : "Halo, " + nama + "!";    
+        }
+        inputNama.addEventListener("input", tampilkanSapaan);
+    </script>
+</body>
+</html>

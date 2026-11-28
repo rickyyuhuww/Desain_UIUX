@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Mandiri - Form Penilaian Mahasiswa</title>
+</head>
+<body>
+    <h2>Form Penilaian Mahasiswa</h2>
+    <input id="nama" type="text" placeholder="Masukkan nama mahasiswa">
+    <input id="nilai" type="number" placeholder="Nilai (0 - 100)" min="0" max="100">
+    <button id="tambah">Tambah</button>
+    <p id="pesan"></p>
+    <ul id="daftar-mahasiswa"></ul>
+
+    <script>
+        const inputNama = document.getElementById("nama");
+        const inputNilai = document.getElementById("nilai");
+        const daftar = document.getElementById("daftar-mahasiswa");
+
+        function cekStatusKelulusan(nilaiAngka) {
+            return nilaiAngka >= 60 ? "Lulus" : "Tidak Lulus";
+        }
+
+        function prosesNilai() {
+            const nama = inputNama.value.trim();
+            const nilaiText = inputNilai.value.trim();
+
+            pesan.textContent = "";
+
+            if (nama === "") {
+                alert("nama wajib diisi");
+                return;
+            }
+
+            if (nilaiText === "") {
+                pesan.textContent = "Nilai wajib diisi";
+                inputNilai.focus();
+                return;
+            }
+
+            const nilai = Number(nilaiText);
+            if (Number.isNaN(nilai) || nilai < 0 || nilai > 100) {
+                pesan.textContent = "Nilai harus 0-100";
+                inputNilai.focus();
+                return;
+            }
+
+            const status = cekStatusKelulusan(nilai);
+
+            const item = document.createElement("li");
+            item.appendChild(document.createTextNode(`${nama} ${nilai} ${status} `));
+
+            const buttonHapus = document.createElement("button");
+            buttonHapus.type = "button";
+            buttonHapus.textContent = "Hapus";
+            buttonHapus.addEventListener("click", () => item.remove());
+
+            item.appendChild(buttonHapus);
+            daftar.appendChild(item);
+
+            inputNama.value = "";
+            inputNilai.value = "";
+            inputNama.focus();
+        }
+
+        document.getElementById("tambah").addEventListener("click", prosesNilai);
+    </script>
+</body>
+</html>
+

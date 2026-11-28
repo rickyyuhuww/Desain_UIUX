@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percobaan 2</title>
+</head>
+<body>
+    <h2>menghitung luas persegi panjang</h2>
+    <p id="hasil"></p>
+
+    <script>
+        function luasPersegiPanjang(panjang, lebar) {
+            return panjang * lebar;
+        }
+
+        const luas = luasPersegiPanjang(8, 5);
+        document.getElementById("hasil").innerHTML = "Luas persegi panjang adalah: " + luas;
+    </script>
+</body>
+</html>
